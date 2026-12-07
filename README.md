@@ -26,7 +26,7 @@ Section and figure numbers refer to the English edition. Paths in the table are 
 | Where in the book | Companion files | What to run or look for |
 |---|---|---|
 | Ch. 2, Fig. 2.2 | [make_fig_borsa.py](python/figures/make_fig_borsa.py) · [price data](python/figures/fig-borsa-msft-april2026.csv) | Recreate the sampled stock-price signal from the 21 daily closing prices supplied with the script. |
-| Ch. 1, §1.4.1 and Ch. 3, Example 3.1 and §3.2.2 | [pendolo_sim.m](matlab/pendolo_sim.m) · [pendolo_dyn.m](matlab/pendolo_dyn.m) | Run `pendolo_sim` to integrate the damped pendulum from a 45° release and plot its state trajectory. The second file supplies the differential equations. |
+| Ch. 1, §1.4.1 and Ch. 3, Example 3.1 and §3.2.3 | [pendolo_sim.m](matlab/pendolo_sim.m) · [pendolo_dyn.m](matlab/pendolo_dyn.m) | Run `pendolo_sim` to integrate the damped pendulum from a 45° release and plot its state trajectory. The second file supplies the differential equations. |
 | Ch. 6, §6.4, Fig. 6.8(b) | [example_rc.m](matlab/example_rc.m) · [example_rc.py](python/example_rc.py) | Plot the closed-form response of the RC circuit to a voltage step. |
 | Ch. 6, §6.4, Fig. 6.9 | [example_mass.m](matlab/example_mass.m) · [example_mass_initial.m](matlab/example_mass_initial.m) · [example_mass.py](python/example_mass.py) | Compare the printed modal formula with a free response computed from the state equations. The latter two files implement the state-space simulation. |
 | Ch. 8, §8.4.1 | [kalman_rag.m](matlab/kalman_rag.m) | Compute the reachability decomposition with the reachable states first, as in the book. |

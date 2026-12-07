@@ -1,5 +1,5 @@
 % STATIONARY_CTMC  Availability of the repairable component in Chapter 19.
-% Columns correspond to the current state: operational or failed.
+% Columns correspond to the current state: up (U, operational) or down (D, failed).
 failureRate = 1;
 repairRate = 9;
 Q = [-failureRate  repairRate;

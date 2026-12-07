@@ -1,5 +1,5 @@
 % STATIONARY_DTMC  Stationary weather probabilities from Chapter 18.
-% Columns correspond to the current weather: fine, rainy and snowy.
+% Columns correspond to the current weather: fine (F), rain (R) and snow (S).
 P = [0   0.25 0.25;
      0.5 0.5  0.25;
      0.5 0.25 0.5];
